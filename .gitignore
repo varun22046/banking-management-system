@@ -1,0 +1,12 @@
+*.class
+*.jar
+/bin/
+/out/
+/.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+report_*.txt
